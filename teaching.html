@@ -1,0 +1,9 @@
+---
+layout: default
+title: Teaching
+permalink: /teaching/
+---
+{% for c in site.data.courses %}<h2>{{ c.name }}</h2>
+<ul>{% for m in c.materials %}<li><a href="{% if m.link contains '://' %}{{ m.link }}{% else %}{{ m.link | relative_url }}{% endif %}">{{ m.title }}</a></li>{% else %}<li>Materials will appear here.</li>{% endfor %}</ul>{% endfor %}
+<h2>Course notes and posts</h2>
+<ul>{% for post in site.categories.teaching %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% else %}<li>No posts yet.</li>{% endfor %}</ul>

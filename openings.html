@@ -1,0 +1,9 @@
+---
+layout: default
+title: Join my lab
+permalink: /openings/
+---
+<p>Summer and winter research positions are listed here.</p>
+{% assign live = site.data.openings | where: "open", true %}
+{% for o in live %}<h2>{{ o.title }}</h2><p>{{ o.duration }}. Apply by {{ o.last_date }}.</p><p>{{ o.details }}</p><p><a class="button" href="mailto:{{ site.email }}?subject={{ o.title | url_encode | replace: '+', '%20' }}">Apply by email</a></p>
+{% else %}<p>There are no open positions right now. Please check back before the summer or winter break.</p>{% endfor %}

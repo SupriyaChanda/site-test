@@ -1,0 +1,7 @@
+---
+layout: default
+---
+<p>I work on Information Retrieval and Natural Language Processing, especially code-mixed text in low-resource Indian languages and Large Language Models. I lead the Multimodal Information Processing (MMIP) Lab at Bennett University.</p>
+<p>I completed my Ph.D. at IIT (BHU) Varanasi (2024), M.Tech. at University of Hyderabad (2018), M.Sc. at Pondicherry University (2016) and B.Sc. at Midnapore College (2014).</p>
+<h2>Recent posts</h2>
+<ul>{% for post in site.posts limit:5 %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>, {{ post.date | date: "%d %b %Y" }}</li>{% endfor %}</ul>

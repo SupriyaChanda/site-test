@@ -1,0 +1,7 @@
+title: Dr. Supriya Chanda
+role: Assistant Professor, Computer Science and Engineering, Bennett University
+email: suplife24@gmail.com
+# Paste your Google Calendar booking page link between the quotes
+booking_url: ""
+permalink: /posts/:title/
+exclude: [README.md]

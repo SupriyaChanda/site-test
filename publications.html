@@ -1,0 +1,7 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+{% assign years = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+{% for y in years %}<h2>{{ y.name }}</h2><ul>{% for p in y.items %}<li>{% if p.link != "" %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}<strong>{{ p.title }}</strong>{% endif %}<br>{{ p.authors }}. {{ p.venue }}.</li>{% endfor %}</ul>{% endfor %}

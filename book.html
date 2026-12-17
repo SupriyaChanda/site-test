@@ -1,0 +1,8 @@
+---
+layout: default
+title: Book a slot
+permalink: /book/
+---
+<p>Students can pick a free time to meet me. Please mention your name, programme and the topic.</p>
+{% if site.booking_url != "" %}<p><a class="button" href="{{ site.booking_url }}">See free slots</a></p>
+{% else %}<p>Online booking is being set up. Until then, <a href="mailto:{{ site.email }}">email me</a> to fix a time.</p>{% endif %}
