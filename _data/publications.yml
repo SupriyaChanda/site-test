@@ -1,0 +1,41 @@
+# Add a new paper by copying one block. The page groups them by year.
+- year: 2024
+  title: "Sentiment analysis of code-mixed Dravidian languages leveraging pretrained model and word-level language tag"
+  authors: "Supriya Chanda, Anshika Mishra, Sukomal Pal"
+  venue: "Natural Language Processing (journal)"
+  link: "https://doi.org/10.1017/nlp.2024.30"
+- year: 2024
+  title: "Hate Content Identification in Code-mixed Social Media Data"
+  authors: "Supriya Chanda, Sukomal Pal"
+  venue: "Book chapter, Chapman and Hall/CRC"
+  link: ""
+- year: 2024
+  title: "Towards Safer Online Spaces: Deep Learning for Hate Speech Detection in Code-Mixed Social Media Conversations"
+  authors: "Supriya Chanda, Abhishek Dhaka, Sukomal Pal"
+  venue: "WebSci 2024"
+  link: ""
+- year: 2024
+  title: "Text Processing on Code-Mixed Social Media Data"
+  authors: "Supriya Chanda"
+  venue: "Ph.D. thesis, IIT (BHU) Varanasi"
+  link: ""
+- year: 2023
+  title: "The Effect of Stopword Removal on Information Retrieval for Code-Mixed Data Obtained Via Social Media"
+  authors: "Supriya Chanda, Sukomal Pal"
+  venue: "SN Computer Science"
+  link: "https://doi.org/10.1007/s42979-023-01942-7"
+- year: 2023
+  title: "Crossing Borders: Multilingual Hate Speech Detection"
+  authors: "Supriya Chanda, Abhishek Dhaka, Sukomal Pal"
+  venue: "FIRE"
+  link: "https://ceur-ws.org/Vol-3681/T6-15.pdf"
+- year: 2023
+  title: "Sarcasm Detection in Tamil and Malayalam Dravidian Code-Mixed Text"
+  authors: "Supriya Chanda, Anshika Mishra, Sukomal Pal"
+  venue: "FIRE"
+  link: "https://ceur-ws.org/Vol-3681/T5-12.pdf"
+- year: 2023
+  title: "Advancing Language Identification in Code-Mixed Tulu Texts: Harnessing Deep Learning Techniques"
+  authors: "Supriya Chanda, Anshika Mishra, Sukomal Pal"
+  venue: "FIRE"
+  link: "https://ceur-ws.org/Vol-3681/T4-6.pdf"

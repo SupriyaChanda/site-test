@@ -1,0 +1,9 @@
+# Change these every semester. To add a file: upload it to the files folder,
+# then add a "- title / link" pair under materials.
+- name: Natural Language Processing
+  materials: []
+  # materials:
+  #   - title: "Lecture 1 slides"
+  #     link: /files/nlp-lecture1.pptx
+- name: Information and Database Management Systems
+  materials: []

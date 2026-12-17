@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head><body>
+<header><a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a><p>{{ site.role }}</p>
+<nav>{% assign links = "Home:/,Book a slot:/book/,Teaching:/teaching/,Publications:/publications/,Join my lab:/openings/" | split: "," %}{% for l in links %}{% assign p = l | split: ":" %}<a href="{{ p[1] | relative_url }}"{% if page.url == p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>{% endfor %}</nav></header>
+<main>{% if page.title %}<h1>{{ page.title }}</h1>{% endif %}{{ content }}</main>
+<footer><a href="mailto:{{ site.email }}">{{ site.email }}</a> <a href="https://scholar.google.com/citations?user=wB9WetAAAAAJ">Google Scholar</a> <a href="https://github.com/SupriyaChanda">GitHub</a> <a href="https://www.linkedin.com/in/supriyachandacs/">LinkedIn</a></footer>
+</body></html>
